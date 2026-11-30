@@ -2,10 +2,11 @@
 
 Ask your AI agent to add your Instagram feed or your Google reviews to your website. It makes the widget and puts it on your site for you.
 
-[SnapWidget](https://snapwidget.com) works with your Instagram, Facebook, TikTok, X and YouTube accounts, your Google and G2 reviews, and your testimonials. This repository has two parts:
+[SnapWidget](https://snapwidget.com) works with your Instagram, Facebook, TikTok, X and YouTube accounts, your Google and G2 reviews, and your testimonials. This repository has three parts:
 
 - **A skill** (`skills/snapwidget/SKILL.md`) that tells the agent how to make a widget and add it to a site, with the steps for WordPress, Wix, Shopify, Squarespace, many other website builders and the JavaScript frameworks.
-- **Plugin files** for Claude Code and Gemini CLI, with the skill and the SnapWidget MCP server.
+- **A second skill** (`skills/local-business-website/SKILL.md`) that builds a one-page website for a local business from its Google Maps listing, with its Google reviews and its Instagram feed.
+- **Plugin files** for Claude Code and Gemini CLI, with the skills and the SnapWidget MCP server.
 
 ## Install
 
@@ -52,6 +53,7 @@ Ask your agent, for example:
 - "Add my Instagram feed to the home page."
 - "Show our Google reviews on the contact page."
 - "Put the videos of my YouTube channel on this site."
+- "Build a website for my client, a plumber in Austin, and show their Google reviews on it."
 
 The first time, the agent signs you in. With a new account, you type in the code that SnapWidget emails to you. To show the posts of an Instagram, Facebook, TikTok or X account, the owner of the account opens a link from the agent and clicks Allow.
 
