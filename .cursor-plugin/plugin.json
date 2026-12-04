@@ -1,7 +1,7 @@
 {
   "name": "snapwidget",
   "description": "Ask Cursor to add your Instagram feed or your Google reviews to your website. It makes the widget and puts it on your site for you.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": {
     "name": "SnapWidget"
   },
@@ -17,5 +17,13 @@
     "website",
     "mcp"
   ],
-  "logo": ".claude-plugin/icon.png"
+  "logo": ".claude-plugin/icon.png",
+  "mcpServers": {
+    "snapwidget": {
+      "url": "https://snapwidget.com/mcp",
+      "auth": {
+        "CLIENT_ID": "01a1a540-0cf2-7324-a610-d2c2e5248a53"
+      }
+    }
+  }
 }
