@@ -6,7 +6,7 @@ Ask your AI agent to add your Instagram feed or your Google reviews to your webs
 
 - **A skill** (`skills/snapwidget/SKILL.md`) that tells the agent how to make a widget and add it to a site, with the steps for WordPress, Wix, Shopify, Squarespace, many other website builders and the JavaScript frameworks.
 - **A second skill** (`skills/local-business-website/SKILL.md`) that builds a one-page website for a local business from its Google Maps listing, with its Google reviews and its Instagram feed.
-- **Plugin files** for Claude Code and Gemini CLI, with the skills and the SnapWidget MCP server.
+- **Plugin files** for Claude Code (in the folder `claude-plugin`), Cursor and Gemini CLI, with the skills and the SnapWidget MCP server.
 
 ## Install
 
