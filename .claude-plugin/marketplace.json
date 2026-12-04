@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "snapwidget",
-      "source": "./",
+      "source": "./claude-plugin",
       "description": "Ask Claude to add your Instagram feed or your Google reviews to your website. It makes the widget and puts it on your site for you."
     }
   ]
