@@ -9,28 +9,20 @@ SnapWidget makes a widget that shows the posts of social accounts, or reviews, o
 
 ## How to call SnapWidget
 
-Use the first that works:
-
-1. **The SnapWidget MCP tools** (`get_account`, `list_widgets`, `create_widget` and the others), when the SnapWidget MCP server (`https://snapwidget.com/mcp`) is connected. The steps below name the CLI command; the MCP tool has the name in brackets.
-2. **The `snapwidget` CLI**, when you have no SnapWidget MCP server. Run `snapwidget --help`. When it is not installed: `npm install -g snapwidget` (Node.js 18 or later). Every command prints JSON. `snapwidget <command> --help` shows the options of a command.
+Use the SnapWidget MCP tools (`get_account`, `list_widgets`, `create_widget` and the others). This plugin adds the SnapWidget MCP server (`https://snapwidget.com/mcp`). The steps below and the guides name a `snapwidget` command first and the MCP tool in brackets: use the MCP tool.
 
 ## Steps
 
 ### 1. Sign in
 
-**With the MCP tools:** run `get_account`. When the SnapWidget MCP server is there but is not signed in, ask the user to sign in to it. Do not install the CLI for this.
+Run `get_account`. When the SnapWidget MCP server is not signed in, ask the user to sign in to it.
 
 - **In Claude Code:** the user runs `/mcp`, picks **snapwidget** and signs in.
 - **In a Claude app:** the user opens **Settings** > **Connectors** and clicks **Connect**.
 
 The user enters their email address, then the code from the email, and clicks **Allow**. This also makes the account of a new user.
 
-**With the CLI:** run `snapwidget account`. When it answers "Sign in first":
-
-- **The user has a SnapWidget account:** run `snapwidget login`. It opens the browser. The user signs in and clicks **Allow**.
-- **A new account:** ask the user for their email address. Run `snapwidget signup --email <address>`. Ask the user for the 6-digit code from the email, then run `snapwidget verify --email <address> --code <code>`.
-
-The CLI keeps the sign-in. Never ask for a password. Never show, copy or save the token yourself.
+Never ask for a password. Never show, copy or save the token yourself.
 
 ### 2. Connect the source of the posts or reviews
 
@@ -51,14 +43,12 @@ Run `snapwidget accounts list` (`list_accounts`) first: the account can be there
 
 ### 4. Put the widget on the site
 
-Run `snapwidget embed <widget_id> --format <format>` (`get_embed_code` gives the HTML code).
+Run `get_embed_code`. It gives the HTML code.
 
-- **React:** `--format react` gives a component. Save it, for example as `components/SnapWidget.jsx`, and render it where the widget goes.
-- **Next.js:** `--format next`. Save it and render it in a page.
-- **React or Next.js with only the MCP tools:** make the component from the HTML code. [references/frameworks.md](references/frameworks.md) shows how.
-- **Plain HTML and server templates** (PHP, Laravel Blade, Rails, Django, Jinja, Liquid, Hugo, Jekyll, Eleventy): `--format html`. Paste the code where the widget goes.
+- **React or Next.js:** make the component from the HTML code. [references/frameworks.md](references/frameworks.md) shows how.
+- **Plain HTML and server templates** (PHP, Laravel Blade, Rails, Django, Jinja, Liquid, Hugo, Jekyll, Eleventy): paste the code where the widget goes.
 - **Vue, Nuxt, Svelte, Astro:** read [references/frameworks.md](references/frameworks.md).
-- **A website builder** (WordPress, Wix, Squarespace, Shopify, Webflow and many more): `--format html`, then follow the builder's guide. [references/index.md](references/index.md) lists them, for example [references/wordpress.md](references/wordpress.md). When you cannot edit the site, give the user the code and the steps.
+- **A website builder** (WordPress, Wix, Squarespace, Shopify, Webflow and many more): follow the builder's guide. [references/index.md](references/index.md) lists them, for example [references/wordpress.md](references/wordpress.md). When you cannot edit the site, give the user the code and the steps.
 
 ### 5. Check it
 
