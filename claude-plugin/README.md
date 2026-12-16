@@ -26,6 +26,18 @@ Ask Claude, for example:
 
 The first time, you sign in to the SnapWidget MCP server. With a new account, you type in the code that SnapWidget emails to you. To show the posts of an Instagram, Facebook, TikTok or X account, the owner of the account opens a link from Claude and clicks Allow.
 
+## What the tools can do
+
+The SnapWidget MCP server works only in the SnapWidget account that you sign in to. Its tools can:
+
+- **Read** your plan, widgets, connected accounts, review sources, reviews, campaigns, invoices and widget analytics.
+- **Make and change** widgets, review sources, reviews, hashtag campaigns and product tags. A change to a widget shows on each website that has the widget, within a few minutes. A hashtag campaign has a public join page.
+- **Show or hide** posts and reviews on your widgets, and approve reviews that wait for approval.
+- **Delete** widgets, reviews, review sources (with all their reviews), hashtag campaigns and the people in a campaign, and remove connected social accounts. A deleted widget shows empty on a site that still has its code. The skill tells Claude to ask you before it deletes a widget, an account or a review source.
+- **Start access to a social account.** For Instagram, Facebook, TikTok or X, the tool gives a link. The owner of the account opens it and clicks Allow. Without that click, nothing is connected.
+
+The tools do not pay and do not change your plan. They give you a link to the payment page, and you pay there. They send no emails or messages, and they do not post to your social accounts.
+
 ## Help
 
 [SnapWidget docs](https://snapwidget.com/docs) · [AI agents](https://snapwidget.com/docs/ai-agents) · [Issues](https://github.com/snapwidget/snapwidget-agent/issues)
